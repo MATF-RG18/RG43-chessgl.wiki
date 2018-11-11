@@ -1,0 +1,4 @@
+Nedelja 1:
+
+Napravljeno osnovno 3D okruzenje: tabla, zamisljeni raspored figura; Omogucena rotacija oko table u ravni ulevo/udesno 
+koriscenjem tastera A i D
