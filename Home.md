@@ -4,3 +4,7 @@ Napravljeno osnovno 3D okruzenje: tabla, zamisljeni raspored figura; Omogucena r
 koriscenjem tastera A i D
 
 Sledece nedelje: Poboljsanje kretanja kroz prostor, sredjivanje table
+
+Nedelja 2:
+
+Popravljanje izgleda table, dodavanje svetla i materijala
