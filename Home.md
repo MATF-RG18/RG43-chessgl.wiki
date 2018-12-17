@@ -8,3 +8,6 @@ Sledece nedelje: Poboljsanje kretanja kroz prostor, sredjivanje table
 Nedelja 2:
 
 Popravljanje izgleda table, dodavanje svetla i materijala
+
+Nedelja 3:
+Zapoceto implementiranje sahovske logike, refaktorisanje koda
