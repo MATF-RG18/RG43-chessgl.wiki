@@ -17,3 +17,4 @@ Nedelja 5:
 Dodate klase za rad sa modelima. Ucitani modeli sahovskih figura i povezani sa odgovarajucim klasama.
 
 Nedelja 6:
+Sredjivanje koda i dodate klase za rad sa teksturama
